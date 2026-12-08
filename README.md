@@ -150,4 +150,4 @@ docs/              Data catalog describing every column across all layers
 EXEC bronze.load_bronze;
 EXEC silver.load_silver;
 ```
-Gold views then compute live when queried.
+Gold views then compute live when queried
